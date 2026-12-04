@@ -10,6 +10,7 @@ This project analyzes a restaurant dataset containing 9,551 records and 21 origi
 - Examine restaurant counts, ratings, and average cost across price ranges.
 - Create additional rating and cost categories.
 
+
 ## Dataset
 - Records: 9,551
 - Original columns: 21
