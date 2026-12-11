@@ -10,6 +10,7 @@ print("COGNIFYZ DATA SCIENCE INTERNSHIP")
 print("RESTAURANT DATA ANALYSIS")
 print("=" * 60)
 
+
 # Load Dataset
 df = pd.read_csv("Dataset (1).csv")
 
